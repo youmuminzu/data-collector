@@ -1,22 +1,27 @@
 [
   {
     "file_name": "beijing_new.csv",
-    "updated_at": "2026-12-28 06:24:27",
-    "upload_at": "2026-12-28 06:24:28"
+    "updated_at": "2026-12-29 09:58:45",
+    "upload_at": "2026-12-29 09:58:47"
   },
   {
     "file_name": "guangdong_new.csv",
-    "updated_at": "2026-12-28 06:24:27",
-    "upload_at": "2026-12-28 06:24:29"
+    "updated_at": "2026-12-29 09:58:45",
+    "upload_at": "2026-12-29 09:58:47"
+  },
+  {
+    "file_name": "hainan_new.csv",
+    "updated_at": "2026-12-29 09:58:45",
+    "upload_at": "2026-12-29 09:58:48"
   },
   {
     "file_name": "hangzhou_new.csv",
-    "updated_at": "2026-12-28 06:24:27",
-    "upload_at": "2026-12-28 06:24:29"
+    "updated_at": "2026-12-29 09:58:45",
+    "upload_at": "2026-12-29 09:58:49"
   },
   {
     "file_name": "zhengzhou_new.csv",
-    "updated_at": "2026-12-28 06:24:27",
-    "upload_at": "2026-12-28 06:24:30"
+    "updated_at": "2026-12-29 09:58:45",
+    "upload_at": "2026-12-29 09:58:49"
   }
 ]
